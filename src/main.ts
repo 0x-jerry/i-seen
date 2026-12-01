@@ -1,9 +1,10 @@
 import { type Plugin, createApp } from 'vue'
+
 import App from './App.vue'
 
+import 'normalize.css'
 import 'overlayscrollbars/overlayscrollbars.css'
 import './styles/global.scss'
-import 'daisyui/theme/light.css'
 import 'uno.css'
 
 const app = createApp(App)

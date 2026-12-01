@@ -5,9 +5,8 @@ import {
   transformerDirectives,
   transformerVariantGroup,
 } from 'unocss'
-import { presetDaisyui } from '@0x-jerry/unocss-preset-daisyui'
 
 export default defineConfig({
-  presets: [presetMini(), presetIcons(), presetDaisyui()],
+  presets: [presetMini(), presetIcons()],
   transformers: [transformerDirectives(), transformerVariantGroup()],
 })

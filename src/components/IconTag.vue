@@ -1,4 +1,4 @@
-<script lang='ts' setup>
+<script lang="ts" setup>
 export interface IconTagProps {
   icon: string
   color?: string
@@ -15,7 +15,7 @@ defineProps<IconTagProps>()
   </div>
 </template>
 
-<style lang='scss'>
+<style lang="scss">
 .icon-tag {
   @apply size-26px rounded-full border-(1 solid current) flex items-center justify-center;
   font-size: 20px;

@@ -1,5 +1,4 @@
-<script lang='ts' setup>
-
+<script lang="ts" setup>
 const timelineConfig = [
   {
     date: '公元 525 年',
@@ -26,34 +25,26 @@ const timelineConfig = [
 
 <template>
   <div class="text-4xl mt-4 ml-50px mb-3 flex items-center gap-1">
-    <button class="btn btn-link text-4xl" @click="$router.push('/')">
+    <button
+      class="cursor-pointer bg-transparent border-0 p-0 text-4xl"
+      @click="$router.push('/')"
+    >
       <span class="i-mdi:arrow-u-left-top"></span>
     </button>
-    <span>
-      日月同错
-    </span>
+    <span> 日月同错 </span>
   </div>
   <hr class="border-0 border-(0 t solid gray-3) mb-4" />
-  <div class="px-50px">
-    <ul class="timeline timeline-snap-icon max-md:timeline-compact timeline-vertical">
-      <li v-for="(item, idx) in timelineConfig">
-        <div class="timeline-middle">
-          <span class="i-mdi:circle inline-flex"></span>
-        </div>
-        <div class="mb-10" :class="[
-          idx % 2 === 0 ? 'timeline-start' : 'timeline-end',
-          idx % 2 === 0 ? ' md:text-end' : 'md:text-start',
-        ]">
-          <time class="font-mono italic">{{ item.date }}</time>
-          <div class="text-lg font-black">{{ item.title }}</div>
-          <div class="content">
-            {{ item.content }}
-          </div>
-        </div>
-        <hr />
+  <div class="px-50px relative">
+    <div class="absolute left-0 top-0 bottom-0 w-1px bg-gray-3"></div>
+    <ul class="[list-style:none] m-0 p-0">
+      <li v-for="item in timelineConfig" class="relative pl-8 pb-10">
+        <span
+          class="i-mdi:circle absolute left-0 top-1 -translate-x-1/2 text-blue-6"
+        ></span>
+        <time class="font-mono italic">{{ item.date }}</time>
+        <div class="text-lg font-black">{{ item.title }}</div>
+        <div>{{ item.content }}</div>
       </li>
     </ul>
   </div>
 </template>
-
-<style lang='scss'></style>

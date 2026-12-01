@@ -3,10 +3,7 @@
     "title": "再见了，橡果兄弟！－奇迹的暑假－",
     "cover": "images/p2681325036.webp",
     "description": "《再见了，橡果兄弟！－奇迹的暑假－》 是于2022年2月18日上映的日本动画电影，由石冢敦子编剧和执导，制作人员基本沿袭2018年电视动画《比宇宙更远的地方》的阵容。故事讲述少年朗真（鸭川朗真）与同龄少年斗斗（御手洗北斗）组成名叫“橡果兄弟 ”的小队，与后来加入团队的少年多洛普（佐久间雫）成为朋友，但因为意外被误认为酿成山林火灾的犯人，为了证明三人无罪展开行动所延伸的经历。",
-    "tags": [
-      "动漫",
-      "电影"
-    ],
+    "tags": ["动漫", "电影"],
     "links": {
       "douban": "https://movie.douban.com/subject/30198955/"
     }
@@ -18,10 +15,7 @@
     "links": {
       "douban": "https://movie.douban.com/subject/30198955/"
     },
-    "tags": [
-      "科幻",
-      "电视剧"
-    ]
+    "tags": ["科幻", "电视剧"]
   },
   {
     "title": "灰与幻想的格林姆迦尔",
@@ -30,9 +24,7 @@
     "links": {
       "douban": "https://movie.douban.com/subject/26644116/"
     },
-    "tags": [
-      "动漫"
-    ]
+    "tags": ["动漫"]
   },
   {
     "title": "高校之神",
@@ -41,9 +33,7 @@
     "links": {
       "douban": "https://movie.douban.com/subject/34984156/"
     },
-    "tags": [
-      "动漫"
-    ]
+    "tags": ["动漫"]
   },
   {
     "title": "咒术回战",
@@ -52,9 +42,7 @@
     "links": {
       "douban": "https://movie.douban.com/subject/34895145/"
     },
-    "tags": [
-      "动漫"
-    ]
+    "tags": ["动漫"]
   },
   {
     "title": "双城之战",
@@ -63,9 +51,7 @@
     "links": {
       "douban": "https://movie.douban.com/subject/34867871/"
     },
-    "tags": [
-      "动漫"
-    ]
+    "tags": ["动漫"]
   },
   {
     "title": "进击的巨人",
@@ -74,9 +60,7 @@
     "links": {
       "douban": "https://movie.douban.com/subject/33440021/"
     },
-    "tags": [
-      "动漫"
-    ]
+    "tags": ["动漫"]
   },
   {
     "title": "基地",
@@ -85,9 +69,7 @@
     "links": {
       "douban": "https://movie.douban.com/subject/3161109/"
     },
-    "tags": [
-      "科幻"
-    ]
+    "tags": ["科幻"]
   },
   {
     "title": "灵笼",
@@ -96,10 +78,7 @@
     "links": {
       "douban": "https://movie.douban.com/subject/27121260/"
     },
-    "tags": [
-      "科幻",
-      "动漫"
-    ]
+    "tags": ["科幻", "动漫"]
   },
   {
     "title": "拾荒者的统治",
@@ -108,10 +87,7 @@
     "links": {
       "douban": "https://movie.douban.com/subject/35932858/"
     },
-    "tags": [
-      "科幻",
-      "动漫"
-    ]
+    "tags": ["科幻", "动漫"]
   },
   {
     "title": "日月同错",
@@ -121,10 +97,6 @@
     "links": {
       "baike": "https://baike.baidu.com/item/%E6%97%A5%E6%9C%88%E5%90%8C%E9%94%99/24158258"
     },
-    "tags": [
-      "国风",
-      "热血",
-      "漫画"
-    ]
+    "tags": ["国风", "热血", "漫画"]
   }
 ]
